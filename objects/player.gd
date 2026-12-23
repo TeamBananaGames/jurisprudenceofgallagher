@@ -17,26 +17,26 @@ class_name Player
 @onready var ledge_detector = $LedgeDetector
 @onready var ledge_grab_timer = $LedgeGrabTimer
 
-const MAX_SPEED_X = 90
+const MAX_SPEED_X = 80
 const MIN_SPEED_X = 5
 const MIN_KNOCKBACK_SPEED = 15
 const RECOIL_SPEED = 150
 
-const JUMP_SPEED = 225
-const POGO_SPEED = 220
-const GRAV_NORMAL = 975
-const GRAV_HOLDING_JUMP = 512
-const TERMINAL_VELOCITY = 275
+const JUMP_SPEED = 180
+const POGO_SPEED = 165
+const GRAV_NORMAL = 800
+const GRAV_HOLDING_JUMP = 450
+const TERMINAL_VELOCITY = 180
 
 const KNOCKBACK_UP_SPEED = 200
 const ON_GROUND_KNOCKBACK_DECELERATION = 400
 const ON_AIR_KNOCKBACK_DECELERATION = 75
 
-const DASH_SPEED = 220
-const ON_GROUND_DASH_DECELERATION = 250
-const ON_AIR_DASH_DECELERATION = 75
-const DASH_JUMP_SPEED_X = 240
-const DASH_JUMP_SPEED_Y = 160
+const DASH_SPEED = 180
+const ON_GROUND_DASH_DECELERATION = 225
+const ON_AIR_DASH_DECELERATION = 70
+const DASH_JUMP_SPEED_X = 200
+const DASH_JUMP_SPEED_Y = 120
 
 const ON_GROUND_WALK_ACCELERATION = 2000
 const HOLD_BUTTON_COUNTER_ACCELERATION = 450
@@ -49,7 +49,7 @@ const SLASH_MAX_ANGLE = deg_to_rad(60)
 
 const LEDGE_GRAB_MIN_Y_SPEED = -150
 
-const CLIMB_SPEED = 80
+const CLIMB_SPEED = 72
 
 signal take_damage
 signal jump
@@ -200,9 +200,10 @@ func on_attack_input():
 				attack_stage = 1
 				
 				if !is_attacking_up and !is_attacking_down:
-					attack_combo_timer.start(player_attack_handler.attack_combo_before_window)
-					combo_stage = 1
-					combo_count += 1
+					if combo_count <= 2:
+						attack_combo_timer.start(player_attack_handler.attack_combo_before_window)
+						combo_stage = 1
+						combo_count += 1
 				
 				if is_attacking_up:
 					attack_type = attack_types.UP_ATTACK
@@ -300,6 +301,8 @@ func _physics_process(delta):
 	
 	# Add the gravity and terminal velocity
 	acceleration_y = GRAV_HOLDING_JUMP if is_pressing_jump else GRAV_NORMAL
+	if is_getting_knockbacked:
+		acceleration_y = GRAV_NORMAL
 	velocity.y += acceleration_y * delta
 	velocity.y = min(velocity.y, TERMINAL_VELOCITY)
 	
@@ -400,7 +403,7 @@ func _physics_process(delta):
 	ledge_detector.scale.x = direction_x
 	
 	# initiate ledge grab if on a ledge, on the wall and inputing movement towards ledge
-	if ledge_detector.is_on_ledge and is_on_wall_only() and input_x_axis == direction_x and velocity.y >= LEDGE_GRAB_MIN_Y_SPEED and ledge_grab_timer.is_stopped():
+	if ledge_detector.is_on_ledge and is_on_wall_only() and input_x_axis == direction_x and velocity.y >= LEDGE_GRAB_MIN_Y_SPEED and ledge_grab_timer.is_stopped() and attack_stage == 0:
 		ledge_grab_timer.start()
 		ledge_grab.emit()
 		# round y position to work with it on a grid
@@ -455,7 +458,11 @@ func _on_attack_timer_timeout():
 		3:
 			# Decay ends
 			attack_stage = 0
-			combo_count = 0
+			# Reset combos if combos finished
+			if combo_count > 2 and combo_stage == 2:
+				attack_combo_timer.stop()
+				combo_stage = 0
+				combo_count = 0
 
 func _on_attack_combo_timer_timeout():
 	match combo_stage:
@@ -554,5 +561,5 @@ func _on_ledge_grab_timer_timeout() -> void:
 	# move forward one player width plus two pixels cuz of the animation
 	# await one frame to let the animation update correctly
 	await get_tree().physics_frame
-	position.y += ledge_detector.middle_raycast.position.y
+	position.y += ledge_detector.middle_raycast.position.y + 1
 	position.x += (collision_shape.shape.size.x + 2) * direction_x

@@ -4,7 +4,7 @@ extends Node
 
 @onready var interact_sign = $InteractSign
 @onready var interaction_manager = get_tree().current_scene.systems.interaction_manager
-@onready var player = get_tree().current_scene.player
+@onready var player : Player = get_tree().current_scene.player
 
 @export_enum("Manuel", "Manuel Only Grounded", "Instant", "Disabled") var interaction_mode : int
 @export var automatically_continue : bool = true
@@ -33,7 +33,7 @@ func _ready():
 
 func _process(delta):
 	interact_sign.position.y = -interact_sign_height
-	interact_sign.visible = interaction_manager.current_interaction_object == self and show_interact_sign and !(interaction_mode == 1 and !player.is_on_floor()) and player.can_move
+	interact_sign.visible = interaction_manager.current_interaction_object == self and show_interact_sign and !(interaction_mode == 1 and !player.is_on_floor()) and player.can_move and !player.ignore_player_input
 
 
 func add_this_interaction(area):

@@ -205,9 +205,9 @@ func get_hit(area):
 	
 	# Hit effect
 	var mat = hit_effect.process_material
-	mat.angle_min = attack_angle
-	mat.angle_max = attack_angle
-	hit_effect.emitting = true
+	mat.angle_min = attack_angle - 30
+	mat.angle_max = attack_angle + 30
+	hit_effect.restart()
 	
 	hit_particle.rotation_degrees = -attack_angle
 	hit_particle.restart()

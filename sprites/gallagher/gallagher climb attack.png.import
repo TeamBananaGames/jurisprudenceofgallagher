@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://7kw6bttt03bg"
-path="res://.godot/imported/Gallagher Right Walking 2.png-170234561a5547fcbf757e4bf36ba53e.ctex"
+uid="uid://dwmm8ide2y0r"
+path="res://.godot/imported/gallagher climb attack.png-e9f49d1f5eec4e36b305dab4ec3c6679.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://sprites/gallagher/Gallagher Right Walking 2.png"
-dest_files=["res://.godot/imported/Gallagher Right Walking 2.png-170234561a5547fcbf757e4bf36ba53e.ctex"]
+source_file="res://sprites/gallagher/gallagher climb attack.png"
+dest_files=["res://.godot/imported/gallagher climb attack.png-e9f49d1f5eec4e36b305dab4ec3c6679.ctex"]
 
 [params]
 

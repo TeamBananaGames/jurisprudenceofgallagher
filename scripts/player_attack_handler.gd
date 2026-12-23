@@ -7,8 +7,8 @@ var attack_knockback = [50, 50, 60]
 var attack_onset = 0.05
 var attack_action = 0.07
 var attack_decay = 0.2
-var attack_combo_before_window = 0.12		#time from beginning of attack to being able to hit combo
-var attack_combo_window = 0.16		#time window for bring able to combo
+var attack_combo_before_window = 0.2		#time from beginning of attack to being able to hit combo
+var attack_combo_window = 0.35		#time window for being able to combo
 
 
 var active_weapon_index : int

@@ -32,11 +32,17 @@ unique_name_in_owner = true
 [node name="LevelRoot" type="Node" parent="." unique_id=663376322]
 unique_name_in_owner = true
 
-[node name="DialogueBox" parent="." unique_id=894017950 instance=ExtResource("3_ygxny")]
+[node name="Control" type="Control" parent="." unique_id=905381663]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 320.0
+offset_bottom = 180.0
+
+[node name="DialogueBox" parent="Control" unique_id=894017950 instance=ExtResource("3_ygxny")]
 unique_name_in_owner = true
 
-[node name="Gui" parent="." unique_id=93544749 instance=ExtResource("4_wi4c7")]
+[node name="Gui" parent="Control" unique_id=93544749 instance=ExtResource("4_wi4c7")]
 unique_name_in_owner = true
 
-[node name="RoomTransitioner" parent="." unique_id=464808315 instance=ExtResource("5_70vka")]
+[node name="RoomTransitioner" parent="Control" unique_id=464808315 instance=ExtResource("5_70vka")]
 unique_name_in_owner = true

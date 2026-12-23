@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://2t77bmi8bj2g"
-path="res://.godot/imported/Gallagher Right Fall 2.png-89c97c04e0d877c8f86dc610d3883a36.ctex"
+uid="uid://dt4u4fmou3oxx"
+path="res://.godot/imported/gallagher slide.png-6b1a7c21776a2abe7ffa2044db5351c9.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://sprites/gallagher/Gallagher Right Fall 2.png"
-dest_files=["res://.godot/imported/Gallagher Right Fall 2.png-89c97c04e0d877c8f86dc610d3883a36.ctex"]
+source_file="res://sprites/gallagher/gallagher slide.png"
+dest_files=["res://.godot/imported/gallagher slide.png-6b1a7c21776a2abe7ffa2044db5351c9.ctex"]
 
 [params]
 

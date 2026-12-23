@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://fut2087o88i2"
-path="res://.godot/imported/Gallagher Up Climbing Attacking 2.png-eb01469dd10c62237b2f5c3df074d8b4.ctex"
+uid="uid://b5rfsw7hxqjip"
+path="res://.godot/imported/gallagher attack up.png-b66aae8b3adb4b2b2c07a4a342f91366.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://sprites/gallagher/Gallagher Up Climbing Attacking 2.png"
-dest_files=["res://.godot/imported/Gallagher Up Climbing Attacking 2.png-eb01469dd10c62237b2f5c3df074d8b4.ctex"]
+source_file="res://sprites/gallagher/gallagher attack up.png"
+dest_files=["res://.godot/imported/gallagher attack up.png-b66aae8b3adb4b2b2c07a4a342f91366.ctex"]
 
 [params]
 

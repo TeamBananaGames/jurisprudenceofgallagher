@@ -29,8 +29,8 @@ particles_anim_loop = false
 
 [sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_fodb4"]
 particle_flag_disable_z = true
-angle_min = 90.000015
-angle_max = 90.000015
+angle_min = 60.00001
+angle_max = 120.000015
 gravity = Vector3(0, 0, 0)
 anim_speed_min = 1.0
 anim_speed_max = 1.0

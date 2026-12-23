@@ -9,6 +9,8 @@ extends AnimatedSprite2D
 
 var physics_frames_passed : int
 
+var attack_started_on_this_frame : bool
+
 
 var animation_index = "idle"
 var finalized_animation_index = "idle":
@@ -65,7 +67,10 @@ func _physics_process(delta):
 		if player.is_getting_knockbacked:
 			animation_index = "fall"
 	
-	finalized_animation_index = animation_index
+	if attack_started_on_this_frame:
+		attack_started_on_this_frame = false
+	else:
+		finalized_animation_index = animation_index
 	
 	# invicibility frames
 	if player.invisibility_frames_timer.is_stopped():
@@ -89,11 +94,15 @@ func start_attack(animation_type, combo_count):
 			animation_index = "attack up"
 		player.attack_types.DOWN_ATTACK:
 			animation_index = "attack down"
+		_:
+			animation_index = "attack 1"
 	
 	if player.is_climbing:
 		animation_index = "climb attack"
 	
-	play(animation_index)
+	finalized_animation_index = animation_index
+	
+	attack_started_on_this_frame = true
 
 
 func dash_particle_emit():

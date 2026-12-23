@@ -26,29 +26,22 @@ layer = 2
 script = ExtResource("1_tdtit")
 choice_box_selection = ExtResource("4_xkgvi")
 
-[node name="Control" type="Control" parent="." unique_id=1569784724]
-layout_mode = 3
-anchors_preset = 0
-offset_right = 320.0
-offset_bottom = 180.0
-theme = ExtResource("1_71qdd")
-
-[node name="MarginContainer" type="MarginContainer" parent="Control" unique_id=1751631375]
-layout_mode = 1
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1751631375]
 anchors_preset = 10
 anchor_right = 1.0
+offset_bottom = 80.0
 grow_horizontal = 2
 
-[node name="VBoxContainer" type="VBoxContainer" parent="Control/MarginContainer" unique_id=1871050012]
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=1871050012]
 layout_mode = 2
 theme_override_constants/separation = 0
 
-[node name="Panel" type="Panel" parent="Control/MarginContainer/VBoxContainer" unique_id=1839344643]
-custom_minimum_size = Vector2(0, 56)
+[node name="Panel" type="Panel" parent="MarginContainer/VBoxContainer" unique_id=1839344643]
+custom_minimum_size = Vector2(0, 40)
 layout_mode = 2
 theme = ExtResource("1_71qdd")
 
-[node name="MarginContainer" type="MarginContainer" parent="Control/MarginContainer/VBoxContainer/Panel" unique_id=1175824783]
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/VBoxContainer/Panel" unique_id=1175824783]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -60,40 +53,39 @@ theme_override_constants/margin_top = 5
 theme_override_constants/margin_right = 5
 theme_override_constants/margin_bottom = 5
 
-[node name="HBoxContainer" type="HBoxContainer" parent="Control/MarginContainer/VBoxContainer/Panel/MarginContainer" unique_id=1438781430]
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer/Panel/MarginContainer" unique_id=1438781430]
 layout_mode = 2
 
-[node name="Portrait" type="TextureRect" parent="Control/MarginContainer/VBoxContainer/Panel/MarginContainer/HBoxContainer" unique_id=183029807]
-custom_minimum_size = Vector2(46, 46)
+[node name="Portrait" type="TextureRect" parent="MarginContainer/VBoxContainer/Panel/MarginContainer/HBoxContainer" unique_id=183029807]
+custom_minimum_size = Vector2(32, 32)
 layout_mode = 2
 texture = ExtResource("4_t04k6")
 expand_mode = 1
 stretch_mode = 3
 
-[node name="VBoxContainer" type="VBoxContainer" parent="Control/MarginContainer/VBoxContainer/Panel/MarginContainer/HBoxContainer" unique_id=90279102]
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/VBoxContainer/Panel/MarginContainer/HBoxContainer" unique_id=90279102]
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_constants/separation = 0
 alignment = 1
 
-[node name="CharacterText" type="RichTextLabel" parent="Control/MarginContainer/VBoxContainer/Panel/MarginContainer/HBoxContainer/VBoxContainer" unique_id=1283878781]
-custom_minimum_size = Vector2(0, 15)
+[node name="CharacterText" type="RichTextLabel" parent="MarginContainer/VBoxContainer/Panel/MarginContainer/HBoxContainer/VBoxContainer" unique_id=1283878781]
 layout_mode = 2
 bbcode_enabled = true
 text = "SAMPLE NAME"
 
-[node name="BodyText" type="RichTextLabel" parent="Control/MarginContainer/VBoxContainer/Panel/MarginContainer/HBoxContainer/VBoxContainer" unique_id=1474425314]
+[node name="BodyText" type="RichTextLabel" parent="MarginContainer/VBoxContainer/Panel/MarginContainer/HBoxContainer/VBoxContainer" unique_id=1474425314]
 layout_mode = 2
 size_flags_vertical = 3
 bbcode_enabled = true
-text = "Sample body text"
+text = "Adegjaşldgşale aoeghaeougğüğüa APIEJGıejgopaıjeıouahegouhguo"
 scroll_active = false
 scroll_following_visible_characters = true
 shortcut_keys_enabled = false
 justification_flags = 0
 visible_characters_behavior = 1
 
-[node name="NextArrow" type="TextureRect" parent="Control/MarginContainer/VBoxContainer/Panel/MarginContainer/HBoxContainer" unique_id=1697519465]
+[node name="NextArrow" type="TextureRect" parent="MarginContainer/VBoxContainer/Panel/MarginContainer/HBoxContainer" unique_id=1697519465]
 custom_minimum_size = Vector2(11, 9)
 custom_maximum_size = Vector2(11, 9)
 layout_mode = 2
@@ -102,23 +94,23 @@ size_flags_vertical = 8
 texture = SubResource("AnimatedTexture_3yn20")
 expand_mode = 3
 
-[node name="PanelContainer" type="PanelContainer" parent="Control/MarginContainer/VBoxContainer" unique_id=34141735]
+[node name="PanelContainer" type="PanelContainer" parent="MarginContainer/VBoxContainer" unique_id=34141735]
 custom_maximum_size = Vector2(128, 280)
 layout_mode = 2
 size_flags_horizontal = 8
 size_flags_vertical = 4
 
-[node name="MarginContainer" type="MarginContainer" parent="Control/MarginContainer/VBoxContainer/PanelContainer" unique_id=1097173032]
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/VBoxContainer/PanelContainer" unique_id=1097173032]
 layout_mode = 2
 theme_override_constants/margin_right = 4
 
-[node name="VBoxContainer" type="VBoxContainer" parent="Control/MarginContainer/VBoxContainer/PanelContainer/MarginContainer" unique_id=2069220136]
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/VBoxContainer/PanelContainer/MarginContainer" unique_id=2069220136]
 layout_mode = 2
 
-[node name="HBoxContainer" parent="Control/MarginContainer/VBoxContainer/PanelContainer/MarginContainer/VBoxContainer" unique_id=563676274 instance=ExtResource("4_xkgvi")]
+[node name="HBoxContainer" parent="MarginContainer/VBoxContainer/PanelContainer/MarginContainer/VBoxContainer" unique_id=563676274 instance=ExtResource("4_xkgvi")]
 layout_mode = 2
 
-[node name="RichTextLabel" parent="Control/MarginContainer/VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/HBoxContainer" index="1"]
+[node name="RichTextLabel" parent="MarginContainer/VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/HBoxContainer" index="1"]
 text = "Sample choice"
 
 [node name="LetterTickTimer" type="Timer" parent="." unique_id=500396605]
@@ -126,4 +118,4 @@ one_shot = true
 
 [connection signal="timeout" from="LetterTickTimer" to="." method="letter_tick"]
 
-[editable path="Control/MarginContainer/VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/HBoxContainer"]
+[editable path="MarginContainer/VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/HBoxContainer"]

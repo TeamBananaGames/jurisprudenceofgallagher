@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://oojrep0u75ow"
-path="res://.godot/imported/Gallagher Right Dodge Roll 2.png-f63e49d123a5dfc0963119c83a683151.ctex"
+uid="uid://cdjpq0g1l5lom"
+path="res://.godot/imported/gallagher ledge grab.png-0d31eb4dc381da4eaf1306fe671dab58.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://sprites/gallagher/Gallagher Right Dodge Roll 2.png"
-dest_files=["res://.godot/imported/Gallagher Right Dodge Roll 2.png-f63e49d123a5dfc0963119c83a683151.ctex"]
+source_file="res://sprites/gallagher/gallagher ledge grab.png"
+dest_files=["res://.godot/imported/gallagher ledge grab.png-0d31eb4dc381da4eaf1306fe671dab58.ctex"]
 
 [params]
 

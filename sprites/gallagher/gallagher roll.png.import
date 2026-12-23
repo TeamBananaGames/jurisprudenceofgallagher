@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dwgholrakyf6h"
-path="res://.godot/imported/Gallagher Right Attack 2.png-ff32f260c46785d481cd40be6e236e97.ctex"
+uid="uid://ctqqw4efr1bvc"
+path="res://.godot/imported/gallagher roll.png-62951177b55065c609486d5405e96a17.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://sprites/gallagher/Gallagher Right Attack 2.png"
-dest_files=["res://.godot/imported/Gallagher Right Attack 2.png-ff32f260c46785d481cd40be6e236e97.ctex"]
+source_file="res://sprites/gallagher/gallagher roll.png"
+dest_files=["res://.godot/imported/gallagher roll.png-62951177b55065c609486d5405e96a17.ctex"]
 
 [params]
 

@@ -2,15 +2,13 @@ extends CanvasLayer
 
 @export var choice_box_selection : PackedScene
 
-@onready var control = $Control
+@onready var portrait_image = $MarginContainer/VBoxContainer/Panel/MarginContainer/HBoxContainer/Portrait
+@onready var character_text_label = $MarginContainer/VBoxContainer/Panel/MarginContainer/HBoxContainer/VBoxContainer/CharacterText
+@onready var text_label = $MarginContainer/VBoxContainer/Panel/MarginContainer/HBoxContainer/VBoxContainer/BodyText
+@onready var next_arrow = $MarginContainer/VBoxContainer/Panel/MarginContainer/HBoxContainer/NextArrow
 
-@onready var portrait_image = $Control/MarginContainer/VBoxContainer/Panel/MarginContainer/HBoxContainer/Portrait
-@onready var character_text_label = $Control/MarginContainer/VBoxContainer/Panel/MarginContainer/HBoxContainer/VBoxContainer/CharacterText
-@onready var text_label = $Control/MarginContainer/VBoxContainer/Panel/MarginContainer/HBoxContainer/VBoxContainer/BodyText
-@onready var next_arrow = $Control/MarginContainer/VBoxContainer/Panel/MarginContainer/HBoxContainer/NextArrow
-
-@onready var choice_box = $Control/MarginContainer/VBoxContainer/PanelContainer
-@onready var choice_box_container = $Control/MarginContainer/VBoxContainer/PanelContainer/MarginContainer/VBoxContainer
+@onready var choice_box = $MarginContainer/VBoxContainer/PanelContainer
+@onready var choice_box_container = $MarginContainer/VBoxContainer/PanelContainer/MarginContainer/VBoxContainer
 
 @onready var letter_tick_timer = $LetterTickTimer
 

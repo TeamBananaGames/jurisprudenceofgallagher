@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cwqebl6ofyui0"
-path="res://.godot/imported/Gallagher Dummy.png-bfbfbdfa7c543ca8901c14cca9dec2ae.ctex"
+uid="uid://ce2qbkmkjjs50"
+path="res://.godot/imported/gallagher dummy.png-66fb283d1c099dbca432cb6bb49e6f56.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://sprites/gallagher/Gallagher Dummy.png"
-dest_files=["res://.godot/imported/Gallagher Dummy.png-bfbfbdfa7c543ca8901c14cca9dec2ae.ctex"]
+source_file="res://sprites/gallagher/gallagher dummy.png"
+dest_files=["res://.godot/imported/gallagher dummy.png-66fb283d1c099dbca432cb6bb49e6f56.ctex"]
 
 [params]
 

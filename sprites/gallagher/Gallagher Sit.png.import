@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bne31d1ows60w"
-path="res://.godot/imported/Gallagher Sit.png-cde9d05a8d058f00e937dcede2313a7e.ctex"
+uid="uid://dbn2ed7esrgpj"
+path="res://.godot/imported/gallagher sit.png-0fd2eb767801a42c94b699d9e797c511.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://sprites/gallagher/Gallagher Sit.png"
-dest_files=["res://.godot/imported/Gallagher Sit.png-cde9d05a8d058f00e937dcede2313a7e.ctex"]
+source_file="res://sprites/gallagher/gallagher sit.png"
+dest_files=["res://.godot/imported/gallagher sit.png-0fd2eb767801a42c94b699d9e797c511.ctex"]
 
 [params]
 

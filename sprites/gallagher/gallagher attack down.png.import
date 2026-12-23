@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ttrl1wb8vfoc"
-path="res://.godot/imported/Gallagher Right Idle 2.png-8fd049623e531da4b158fe25ee74b716.ctex"
+uid="uid://bsbqryh3d1jpo"
+path="res://.godot/imported/gallagher attack down.png-5b054eabdb62dab3a43740d056ff07f6.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://sprites/gallagher/Gallagher Right Idle 2.png"
-dest_files=["res://.godot/imported/Gallagher Right Idle 2.png-8fd049623e531da4b158fe25ee74b716.ctex"]
+source_file="res://sprites/gallagher/gallagher attack down.png"
+dest_files=["res://.godot/imported/gallagher attack down.png-5b054eabdb62dab3a43740d056ff07f6.ctex"]
 
 [params]
 

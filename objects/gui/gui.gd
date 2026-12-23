@@ -1,10 +1,7 @@
 extends CanvasLayer
 
-
-@onready var control = $Control
-
-@onready var hearts = $Control/PanelContainer/MarginContainer/HBoxContainer/Hearts
-@onready var gold_counter_text = $Control/PanelContainer/MarginContainer/HBoxContainer/GoldCounter/RichTextLabel
+@onready var hearts = $PanelContainer/MarginContainer/HBoxContainer/Hearts
+@onready var gold_counter_text = $PanelContainer/MarginContainer/HBoxContainer/GoldCounter/RichTextLabel
 
 var heart_sprites
 

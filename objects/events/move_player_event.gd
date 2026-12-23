@@ -4,9 +4,12 @@ extends Event
 
 @onready var player = get_tree().current_scene.player
 
+signal movement_finished
+
 
 func execute_movement(index : int):
 	var action = movements[index].input_action
+	
 	if action != "Move to Point":
 		player.simulated_inputs[action] = true
 		await get_tree().create_timer(movements[index].duration).timeout
@@ -28,6 +31,8 @@ func execute_movement(index : int):
 		
 		player.global_position.x = target_point.x
 		player.velocity = Vector2.ZERO + Vector2.DOWN * player.velocity.y
+	
+	movement_finished.emit()
 
 
 func on_execute():
@@ -35,9 +40,10 @@ func on_execute():
 	
 	var index : int = 0
 	for i in movements:
-		await execute_movement(index)
+		execute_movement(index)
 		await get_tree().create_timer(movements[index].time_to_next_input).timeout
 		index += 1
+	await movement_finished
 	finish()
 
 
